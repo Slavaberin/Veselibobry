@@ -1,5 +1,5 @@
 {
- "updated": "30.11.2026 23:50",
+ "updated": "01.12.2026 00:20",
  "v": 1,
  "prod_last": {
   "date": "30.11",
@@ -9,7 +9,7 @@
   "change": -46.3,
   "status": "bad"
  },
- "prod_month": 32438,
+ "prod_month": 0,
  "stock": {
   "date": "30.11",
   "value": 4286
