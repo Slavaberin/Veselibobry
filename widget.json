@@ -1,18 +1,18 @@
 {
- "updated": "06.12.2026 20:00",
+ "updated": "06.12.2026 20:10",
  "v": 1,
  "prod_last": {
-  "date": "05.12",
-  "value": 964,
-  "prev": 1178,
-  "prev_date": "04.12",
-  "change": -18.2,
-  "status": "warn"
+  "date": "06.12",
+  "value": 431,
+  "prev": 964,
+  "prev_date": "05.12",
+  "change": -55.3,
+  "status": "bad"
  },
- "prod_month": 5301,
+ "prod_month": 5732,
  "stock": {
   "date": "06.12",
-  "value": 3266
+  "value": 4130
  },
  "stearic": {
   "date": "27.11",
