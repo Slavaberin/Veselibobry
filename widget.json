@@ -1,15 +1,15 @@
 {
- "updated": "09.12.2026 20:00",
+ "updated": "09.12.2026 20:20",
  "v": 1,
  "prod_last": {
-  "date": "08.12",
-  "value": 1292,
-  "prev": 1282,
-  "prev_date": "07.12",
-  "change": 0.8,
-  "status": "neutral"
+  "date": "09.12",
+  "value": 619,
+  "prev": 1292,
+  "prev_date": "08.12",
+  "change": -52.1,
+  "status": "bad"
  },
- "prod_month": 8802,
+ "prod_month": 9421,
  "stock": {
   "date": "09.12",
   "value": 3886
