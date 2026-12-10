@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-10 08:30",
+ "updated": "2026-12-10 09:00",
  "current": {
+  "date": "10.12",
+  "shift": "day",
+  "label": "День 09:00–20:45",
+  "label_en": "Day 09:00–20:45",
+  "machines": [
+   {
+    "machine": "Machine 2 B2",
+    "parts": 0,
+    "work_min": 0,
+    "cycle_s": null
+   },
+   {
+    "machine": "Machine 4 B2",
+    "parts": 0,
+    "work_min": 0,
+    "cycle_s": null
+   },
+   {
+    "machine": "Machine 5 B2",
+    "parts": 0,
+    "work_min": 0,
+    "cycle_s": null
+   }
+  ],
+  "total": 0,
+  "cycle_s": null
+ },
+ "previous": {
   "date": "09.12",
   "shift": "night",
   "label": "Ніч 21:00–08:45",
@@ -21,39 +49,11 @@
    {
     "machine": "Machine 5 B2",
     "parts": 31,
-    "work_min": 425,
-    "cycle_s": 823
+    "work_min": 440,
+    "cycle_s": 852
    }
   ],
   "total": 31,
-  "cycle_s": 823
- },
- "previous": {
-  "date": "09.12",
-  "shift": "day",
-  "label": "День 09:00–20:45",
-  "label_en": "Day 09:00–20:45",
-  "machines": [
-   {
-    "machine": "Machine 2 B2",
-    "parts": 32,
-    "work_min": 464,
-    "cycle_s": 870
-   },
-   {
-    "machine": "Machine 4 B2",
-    "parts": 0,
-    "work_min": 0,
-    "cycle_s": null
-   },
-   {
-    "machine": "Machine 5 B2",
-    "parts": 30,
-    "work_min": 578,
-    "cycle_s": 1156
-   }
-  ],
-  "total": 62,
-  "cycle_s": 1008
+  "cycle_s": 852
  }
 }
