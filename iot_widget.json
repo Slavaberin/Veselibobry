@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 20:00",
+ "updated": "2026-12-10 20:30",
  "current": {
   "date": "10.12",
   "shift": "day",
@@ -21,12 +21,12 @@
    {
     "machine": "Machine 5 B2",
     "parts": 34,
-    "work_min": 650,
-    "cycle_s": 1147
+    "work_min": 680,
+    "cycle_s": 1200
    }
   ],
   "total": 64,
-  "cycle_s": 1111
+  "cycle_s": 1139
  },
  "previous": {
   "date": "09.12",
