@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 22:30",
+ "updated": "2026-12-13 23:00",
  "current": {
   "date": "13.12",
   "shift": "night",
@@ -8,9 +8,9 @@
   "machines": [
    {
     "machine": "Machine 2 B2",
-    "parts": 8,
-    "work_min": 90,
-    "cycle_s": 676
+    "parts": 9,
+    "work_min": 120,
+    "cycle_s": 801
    },
    {
     "machine": "Machine 4 B2",
@@ -20,13 +20,13 @@
    },
    {
     "machine": "Machine 5 B2",
-    "parts": 5,
-    "work_min": 90,
-    "cycle_s": 1081
+    "parts": 7,
+    "work_min": 120,
+    "cycle_s": 1029
    }
   ],
-  "total": 13,
-  "cycle_s": 831
+  "total": 16,
+  "cycle_s": 900
  },
  "previous": {
   "date": "13.12",
