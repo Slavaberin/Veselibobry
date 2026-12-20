@@ -1,5 +1,5 @@
 {
- "updated": "20.12.2026 16:30",
+ "updated": "20.12.2026 16:40",
  "v": 1,
  "prod_last": {
   "date": "20.12",
@@ -11,7 +11,7 @@
  },
  "prod_month": 20573,
  "stock": {
-  "date": "19.12",
+  "date": "20.12",
   "value": 4502
  },
  "stearic": {
@@ -20,8 +20,8 @@
   "status": "bad"
  },
  "qm": {
-  "date": "19.12",
-  "value": 36.2,
-  "status": "bad"
+  "date": "20.12",
+  "value": 23.6,
+  "status": "good"
  }
 }
