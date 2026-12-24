@@ -1,22 +1,22 @@
 {
- "updated": "24.12.2026 09:30",
+ "updated": "24.12.2026 09:50",
  "v": 1,
  "prod_last": {
   "date": "23.12",
-  "value": 619,
+  "value": 1219,
   "prev": 1034,
   "prev_date": "22.12",
-  "change": -40.1,
-  "status": "bad"
+  "change": 17.9,
+  "status": "good"
  },
- "prod_month": 24553,
+ "prod_month": 25153,
  "stock": {
   "date": "23.12",
   "value": 4402
  },
  "stearic": {
-  "date": "15.12",
-  "value": 57.2,
+  "date": "23.12",
+  "value": 56.2,
   "status": "bad"
  },
  "qm": {
