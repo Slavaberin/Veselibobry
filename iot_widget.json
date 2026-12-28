@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 21:00",
+ "updated": "2026-12-28 21:30",
  "current": {
   "date": "28.12",
   "shift": "night",
@@ -8,15 +8,15 @@
   "machines": [
    {
     "machine": "Machine 2 B2",
-    "parts": 0,
-    "work_min": 0,
-    "cycle_s": null
+    "parts": 2,
+    "work_min": 29,
+    "cycle_s": 870
    },
    {
     "machine": "Machine 4 B2",
-    "parts": 0,
-    "work_min": 0,
-    "cycle_s": null
+    "parts": 2,
+    "work_min": 30,
+    "cycle_s": 903
    },
    {
     "machine": "Machine 5 B2",
@@ -25,8 +25,8 @@
     "cycle_s": null
    }
   ],
-  "total": 0,
-  "cycle_s": null
+  "total": 4,
+  "cycle_s": 885
  },
  "previous": {
   "date": "28.12",
@@ -42,9 +42,9 @@
    },
    {
     "machine": "Machine 4 B2",
-    "parts": 31,
+    "parts": 32,
     "work_min": 576,
-    "cycle_s": 1116
+    "cycle_s": 1081
    },
    {
     "machine": "Machine 5 B2",
@@ -53,7 +53,7 @@
     "cycle_s": 1175
    }
   ],
-  "total": 106,
-  "cycle_s": 979
+  "total": 107,
+  "cycle_s": 970
  }
 }
